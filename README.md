@@ -74,25 +74,30 @@ I'm building a collection of practical projects focused on solving real-world IT
 
 A web-based application designed to manage IT assets, hardware inventory, employee assignments and equipment maintenance records.
 
+
 ### 2. IT Infrastructure Monitoring Toolkit
 **Technologies:** PowerShell, Windows Administration
 
 A collection of automation scripts for monitoring system health, checking network connectivity, diagnosing DNS issues and performing basic IT infrastructure checks.
+
 
 ### 3. IT Helpdesk Ticketing System
 **Technologies:** PHP, MySQL, Bootstrap and JavaScript
 
 A ticket management application designed to help employees report IT issues, track support requests and monitor troubleshooting progress.
 
+
 ### 4. Equipment Calibration Reminder System
 **Technologies:** Excel VBA, SQL and Microsoft Outlook
 
 An automation solution for tracking equipment calibration schedules and identifying upcoming, imminent and overdue calibration dates.
 
+
 ### 5. Manufacturing Production Monitoring Dashboard
 **Technologies:** Python, SQL and Data Visualization
 
 A dashboard concept for analysing production output, rejected parts, yield performance and manufacturing statistics using sample datasets.
+
 
 ### 6. UHostel – Student Hostel Booking System
 **Technologies:** PHP, MySQL, HTML, CSS and JavaScript
