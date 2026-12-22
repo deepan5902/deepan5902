@@ -1,10 +1,10 @@
-# Hi there, I'm Deepan Devaraju 👋
+# Hi there, I'm Deepan Devaraju!
 
 ### IT Executive | Software Engineer | Web Application Developer
 
 Welcome to my GitHub profile!
 
-I'm an IT professional from Malaysia with experience in IT support, software development, database management, system troubleshooting and business process automation.
+I'm an IT professional from Ipoh, Perak with experience in IT support, software development, database management, system troubleshooting and business process automation.
 
 I enjoy developing practical technology solutions, troubleshooting technical problems and automating repetitive tasks to improve operational efficiency.
 
@@ -12,30 +12,34 @@ I'm continuously expanding my technical knowledge and building projects that dem
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 💼 Interested in IT Support, IT Executive, Software Engineering and Software Development opportunities.
-- 🖥️ Experienced in supporting IT operations and troubleshooting hardware, software and network-related issues.
-- 🌐 Interested in developing web applications and database-driven systems.
-- ⚙️ Passionate about automation and improving business workflows.
-- 🗄️ Familiar with database management, SQL queries and application development.
-- 📚 Continuously learning new technologies and improving my programming skills.
-- 🇲🇾 Based in Malaysia and open to new career opportunities.
+- Interested in IT Support, IT Executive, Software Engineering and Software Development opportunities.
+- Experienced in supporting IT operations and troubleshooting hardware, software and network-related issues.
+- Interested in developing web applications and database-driven systems.
+- Passionate about automation and improving business workflows.
+- Familiar with database management, SQL queries and application development.
+- Continuously learning new technologies and improving my programming skills.
+- 🇲🇾 based in Ipoh, Perak and able to relocate to Selangor/Kuala Lumpur open to new career opportunities.
 
 ---
 
-## 🛠️ Technical Skills & Technologies
+## Technical Skills & Technologies
 
 ### Programming Languages
 - PHP
 - Python
 - JavaScript
+- Java
+- C++
 - C#
+- R programming
+- Perl script
 - PowerShell
 
 ### Web Development
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
 - PHP
 
@@ -61,7 +65,7 @@ I'm continuously expanding my technical knowledge and building projects that dem
 
 ---
 
-## 🚀 Projects & Portfolio
+## Projects & Portfolio
 
 I'm building a collection of practical projects focused on solving real-world IT and business problems.
 
@@ -99,7 +103,7 @@ A student hostel booking application concept developed to simplify hostel room s
 
 ---
 
-## 🎯 Areas of Interest
+## Areas of Interest
 
 - Software Engineering and Web Application Development
 - IT Infrastructure and Systems Administration
@@ -111,7 +115,7 @@ A student hostel booking application concept developed to simplify hostel room s
 
 ---
 
-## 📖 Currently Learning
+## Currently Learning
 
 - Improving PHP and Python development skills.
 - Building database-driven web applications.
@@ -121,15 +125,15 @@ A student hostel booking application concept developed to simplify hostel room s
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 I'm always interested in connecting with IT professionals, software developers, technology enthusiasts and potential employers.
 
-- 💼 LinkedIn: [Deepan Devaraju](https://www.linkedin.com/in/deepan-devaraju-4b60a7250/)
-- 💻 GitHub: [@deepan5902](https://github.com/deepan5902)
+- LinkedIn: [Deepan Devaraju](https://www.linkedin.com/in/deepan-devaraju-4b60a7250/)
+- GitHub: [@deepan5902](https://github.com/deepan5902)
 
 ---
 
-⭐ Thank you for visiting my GitHub profile!
+Thank you for visiting my GitHub profile!
 
 **Building, learning, troubleshooting and automating — one project at a time.**
