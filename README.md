@@ -20,7 +20,7 @@ I'm continuously expanding my technical knowledge and building projects that dem
 - Passionate about automation and improving business workflows.
 - Familiar with database management, SQL queries and application development.
 - Continuously learning new technologies and improving my programming skills.
-- 🇲🇾 based in Ipoh, Perak and able to relocate to Selangor/Kuala Lumpur open to new career opportunities.
+- Based in Ipoh, Perak, Malaysia. Open to relocation to Selangor/Kuala Lumpur for suitable career opportunities.
 
 ---
 
